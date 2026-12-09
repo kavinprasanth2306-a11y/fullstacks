@@ -17,20 +17,37 @@ function App() {
           margin: 0;
           padding: 32px 20px;
         }
+        #root {
+          width: 100%;
+          border-inline: none;
+          text-align: left;
+        }
         .page {
           max-width: 720px;
           margin: 0 auto;
+          text-align: left;
         }
         .card {
           background: #ffffff;
           border: 1px solid #e5e7eb;
           border-radius: 10px;
-          padding: 18px 20px;
+          padding: 20px 24px;
           margin-bottom: 16px;
         }
-        h1, h2, h3 {
+        h1 {
           color: #111827;
-          margin-top: 0;
+          font-size: clamp(26px, 4vw, 36px);
+          line-height: 1.25;
+          margin: 0 0 10px;
+        }
+        h2, h3 {
+          color: #111827;
+          line-height: 1.3;
+          margin: 0 0 8px;
+        }
+        p {
+          margin: 0 0 8px;
+          line-height: 1.5;
         }
         a {
           color: #2563eb;
@@ -39,6 +56,8 @@ function App() {
         ul {
           padding-left: 20px;
           margin: 8px 0 0;
+          text-align: left;
+          line-height: 1.7;
         }
         .btn {
           background: #111827;
@@ -48,6 +67,7 @@ function App() {
           padding: 8px 14px;
           cursor: pointer;
           font-size: 14px;
+          margin-top: 6px;
         }
         .note {
           color: #4b5563;
