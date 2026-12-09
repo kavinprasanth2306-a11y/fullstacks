@@ -12,10 +12,7 @@ function App() {
       <style>{`
         body {
           background-color: white;
-          background-image: url('https://tse2.mm.bing.net/th/id/OIP.pZNz0EBo8s79CnGQ0E7EJQHaEo?r=0&pid=Api&h=220&P=0');
-          background-size: cover;
-          background-repeat: no-repeat;
-          background-position: center;
+          
         }
         h1, h2 {
           color: black;
